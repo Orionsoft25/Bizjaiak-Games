@@ -1,0 +1,52 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+/* ✅ clave para que widths + padding no sumen cosas raras */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0b1220;
+}
+
+/* ✅ CRÍTICO:
+   #app NO debe centrar y encoger el layout.
+   Debe ocupar todo el viewport y dejar que AppShell gestione el ancho. */
+#app {
+  width: 100%;
+  height: 100%;
+  display: block; /* <-- antes era flex centrando */
+}
+
+/* Canvas: que ocupe el contenedor (Phaser ya gestiona DPR) */
+#app canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Mejor feeling en móvil */
+button, input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+canvas {
+  image-rendering: auto;
+}
+
+input {
+  touch-action: manipulation;
+}
+
+/* Evita que el scrollbar interno “robe” ancho en desktop */
+.appScroll {
+  scrollbar-width: none; /* Firefox */
+}
+.appScroll::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}

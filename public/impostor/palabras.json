@@ -1,0 +1,2126 @@
+{
+  "version": 1,
+  "tier": "pack",
+  "meta": {
+    "title": "",
+    "categoriesCatalog": [
+      "Animales",
+      "Comida",
+      "Vehiculos",
+      "Objetos de casa",
+      "Profesiones",
+      "Cine y entretenimiento",
+      "Lugares",
+      "Ropa",
+      "Tecnologia",
+      "Videojuegos",
+      "Musica",
+      "Clima y naturaleza",
+      "Cosas de niños",
+      "Cosas abstractas",
+      "Deportes"
+    ]
+  },
+  "items": [
+    {
+      "id": "i_edaf4803",
+      "text": "perro",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_2d9b98e1",
+      "text": "gato",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_3cf5be42",
+      "text": "león",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_b5d06ae4",
+      "text": "tigre",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_ba13bb4b",
+      "text": "elefante",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_88b91ad3",
+      "text": "jirafa",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_33e55802",
+      "text": "cebra",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_eb2755ad",
+      "text": "lobo",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_698c860a",
+      "text": "oso",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_900f09fb",
+      "text": "zorro",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_c2b1a3d3",
+      "text": "conejo",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_717e1ac9",
+      "text": "ratón",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_705010e6",
+      "text": "canguro",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_b5c90351",
+      "text": "koala",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_a927cbb7",
+      "text": "panda",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_cf1a5f7d",
+      "text": "delfín",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_98f27308",
+      "text": "tiburón",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_2cf93ccd",
+      "text": "pulpo",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_f5474321",
+      "text": "ballena",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_c5895180",
+      "text": "pingüino",
+      "categories": [
+        "Animales"
+      ]
+    },
+    {
+      "id": "i_c8202af1",
+      "text": "pizza",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_335cc552",
+      "text": "hamburguesa",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_465286fc",
+      "text": "sushi",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_57f9ec48",
+      "text": "paella",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_1c4f9da3",
+      "text": "taco",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_1774f593",
+      "text": "ensalada",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_7668ced6",
+      "text": "spaghetti",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_35bb0b31",
+      "text": "tortilla",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_c62f8c60",
+      "text": "croqueta",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_9714114e",
+      "text": "queso",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_772b4812",
+      "text": "jamón",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_89850ba8",
+      "text": "chocolate",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_be9446b7",
+      "text": "helado",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_fad77a7e",
+      "text": "galleta",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_f2c6bb94",
+      "text": "donut",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_841a9e76",
+      "text": "pastel",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_1e74563e",
+      "text": "arroz",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_a8d36a48",
+      "text": "pan",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_99c90f31",
+      "text": "huevo",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_f9f99384",
+      "text": "salchicha",
+      "categories": [
+        "Comida"
+      ]
+    },
+    {
+      "id": "i_d7ba9c71",
+      "text": "coche",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_b9221359",
+      "text": "moto",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_949e8917",
+      "text": "bicicleta",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_fe64ef05",
+      "text": "camión",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_d0dffec2",
+      "text": "autobús",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_b802ae05",
+      "text": "tren",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_c03594fc",
+      "text": "metro",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_da36a116",
+      "text": "avión",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_12420bbb",
+      "text": "helicóptero",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_7e8eeaa7",
+      "text": "barco",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_b2ea808b",
+      "text": "submarino",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_99c944a4",
+      "text": "patinete",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_6a7095c1",
+      "text": "tractor",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_f1d5f302",
+      "text": "ambulancia",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_84e2b637",
+      "text": "taxi",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_c4631623",
+      "text": "caravana",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_def5973e",
+      "text": "tranvía",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_f634c30c",
+      "text": "cohete",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_5594c95a",
+      "text": "velero",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_f477ed9b",
+      "text": "furgoneta",
+      "categories": [
+        "Vehiculos"
+      ]
+    },
+    {
+      "id": "i_c63fa475",
+      "text": "mesa",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_67438c7d",
+      "text": "silla",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_e5e0d04a",
+      "text": "sofá",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_e6c9ecd2",
+      "text": "cama",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_0b46e875",
+      "text": "almohada",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_b2133078",
+      "text": "manta",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_87acc5df",
+      "text": "lámpara",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_1e73847e",
+      "text": "televisión",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_4731dba3",
+      "text": "nevera",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_0d1167f1",
+      "text": "microondas",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_7ff07034",
+      "text": "horno",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_47dcfc2b",
+      "text": "tostadora",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_e953e98e",
+      "text": "espejo",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_87851da2",
+      "text": "armario",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_9482035c",
+      "text": "cortina",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_a0691fb8",
+      "text": "alfombra",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_3797d6aa",
+      "text": "ventana",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_11ee0b7c",
+      "text": "puerta",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_5427dd0a",
+      "text": "reloj",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_8856cff0",
+      "text": "cuadro",
+      "categories": [
+        "Objetos de casa"
+      ]
+    },
+    {
+      "id": "i_0482ff83",
+      "text": "médico",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_9e65f27a",
+      "text": "enfermero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_494a0d7a",
+      "text": "profesor",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_e0236400",
+      "text": "policía",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_c12dce6f",
+      "text": "bombero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_2e48cef4",
+      "text": "panadero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_bc807660",
+      "text": "cocinero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_9896768e",
+      "text": "electricista",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_d0c35b64",
+      "text": "fontanero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_5d53447c",
+      "text": "carpintero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_9e13907a",
+      "text": "arquitecto",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_5c306d1a",
+      "text": "ingeniero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_3f82ecc4",
+      "text": "actor",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_a2776509",
+      "text": "cantante",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_99a97933",
+      "text": "periodista",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_9ca7ab6c",
+      "text": "abogado",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_2a8d3d47",
+      "text": "dentista",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_f88d9eaa",
+      "text": "piloto",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_60198c37",
+      "text": "taxista",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_abf658f4",
+      "text": "jardinero",
+      "categories": [
+        "Profesiones"
+      ]
+    },
+    {
+      "id": "i_3305329f",
+      "text": "fútbol",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_3575d58c",
+      "text": "baloncesto",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_0f576f70",
+      "text": "tenis",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_82248ee3",
+      "text": "golf",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_ad5db18a",
+      "text": "boxeo",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_6de5e82c",
+      "text": "natación",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_423eb460",
+      "text": "ciclismo",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_6dad4c05",
+      "text": "atletismo",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_86bb6f60",
+      "text": "rugby",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_6213c30e",
+      "text": "béisbol",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_4977ee74",
+      "text": "surf",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_b7f59d11",
+      "text": "esquí",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_1eb02e98",
+      "text": "snowboard",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_d3d4481a",
+      "text": "voleibol",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_2d5c55b5",
+      "text": "ping pong",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_fa5b3dd9",
+      "text": "hockey",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_5534ca7c",
+      "text": "karate",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_52d325f3",
+      "text": "judo",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_38f4d4c9",
+      "text": "skate",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_45f89591",
+      "text": "escalada",
+      "categories": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "i_53c06a9a",
+      "text": "película",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_e12e6dbe",
+      "text": "serie",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_8b31031c",
+      "text": "cine",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_934c75f1",
+      "text": "actor",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_af17f63c",
+      "text": "director",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_697399ad",
+      "text": "guion",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_0908c17d",
+      "text": "cámara",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_75a38485",
+      "text": "escena",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_ae66901e",
+      "text": "tráiler",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_f68f6837",
+      "text": "estreno",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_84b44688",
+      "text": "festival",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_524b32ad",
+      "text": "premio",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_135a2fd8",
+      "text": "Oscar",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_c9733f45",
+      "text": "Hollywood",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_271ab268",
+      "text": "Netflix",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_69b1512a",
+      "text": "pantalla",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_c7b7fdfc",
+      "text": "butaca",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_b25eb3e0",
+      "text": "palomitas",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_4ad724b9",
+      "text": "micrófono",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_38b8f01e",
+      "text": "escenario",
+      "categories": [
+        "Cine y entretenimiento"
+      ]
+    },
+    {
+      "id": "i_6e24d494",
+      "text": "playa",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_2766fea6",
+      "text": "montaña",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_ab958a58",
+      "text": "desierto",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_af70c8de",
+      "text": "selva",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_d7bbfeaa",
+      "text": "bosque",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_087cb4a2",
+      "text": "isla",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_fbcb68ac",
+      "text": "ciudad",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_b93ffc8f",
+      "text": "pueblo",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_e1f662f6",
+      "text": "parque",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_3937e4d9",
+      "text": "zoológico",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_20fb648b",
+      "text": "aeropuerto",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_65de0160",
+      "text": "estación",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_ab0aae19",
+      "text": "hotel",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_e67cab34",
+      "text": "restaurante",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_6a8ddd9e",
+      "text": "museo",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_831f710f",
+      "text": "biblioteca",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_675d0f84",
+      "text": "hospital",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_274988fb",
+      "text": "escuela",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_db57bf16",
+      "text": "castillo",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_2ef45034",
+      "text": "puente",
+      "categories": [
+        "Lugares"
+      ]
+    },
+    {
+      "id": "i_192cf41b",
+      "text": "camiseta",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_7cb5f3ad",
+      "text": "pantalón",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_e0157771",
+      "text": "chaqueta",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_0f7f0d70",
+      "text": "abrigo",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_6bc14cae",
+      "text": "vestido",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_b145551e",
+      "text": "falda",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_d774ed3a",
+      "text": "sudadera",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_6127ab62",
+      "text": "jersey",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_43d7cfdc",
+      "text": "calcetines",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_d5fa221b",
+      "text": "zapatos",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_4d4c39a1",
+      "text": "zapatillas",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_155e97b9",
+      "text": "gorra",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_3373b564",
+      "text": "sombrero",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_f3e86ced",
+      "text": "bufanda",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_b53b46bc",
+      "text": "guantes",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_6b4c46df",
+      "text": "cinturón",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_6bb1ba5f",
+      "text": "pijama",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_d61c5ba9",
+      "text": "bikini",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_1ba8cb6f",
+      "text": "bañador",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_25cf5269",
+      "text": "chaleco",
+      "categories": [
+        "Ropa"
+      ]
+    },
+    {
+      "id": "i_5d300171",
+      "text": "móvil",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_23c2b608",
+      "text": "ordenador",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_85b6424a",
+      "text": "tablet",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_f9b15fe9",
+      "text": "teclado",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_bb4ba7af",
+      "text": "ratón",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_b8edd1a2",
+      "text": "pantalla",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_3b2e149e",
+      "text": "internet",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_16b24e46",
+      "text": "wifi",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_347f5887",
+      "text": "router",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_4dfa5def",
+      "text": "app",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_6a7b96ed",
+      "text": "código",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_80fdca14",
+      "text": "robot",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_4f901847",
+      "text": "drone",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_ad4c7388",
+      "text": "cámara",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_023efaef",
+      "text": "altavoz",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_ec8b2d26",
+      "text": "auriculares",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_d287917c",
+      "text": "microchip",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_d0deedcd",
+      "text": "servidor",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_e8afdd19",
+      "text": "batería",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_ec6cdf92",
+      "text": "cargador",
+      "categories": [
+        "Tecnologia"
+      ]
+    },
+    {
+      "id": "i_9ff77a80",
+      "text": "consola",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_1b6a9024",
+      "text": "mando",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_fc8d861c",
+      "text": "nivel",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_81ac1456",
+      "text": "enemigo",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_2190dcf5",
+      "text": "jefe",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_89e07694",
+      "text": "misión",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_69a8ad54",
+      "text": "mapa",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_bb7d6aff",
+      "text": "personaje",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_d5e584ed",
+      "text": "inventario",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_6020139b",
+      "text": "puntuación",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_02741a74",
+      "text": "bonus",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_5ebd9228",
+      "text": "checkpoint",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_262d2a3d",
+      "text": "skin",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_e237bb05",
+      "text": "avatar",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_11a230e8",
+      "text": "tutorial",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_f8f7ca02",
+      "text": "multijugador",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_a1d5c082",
+      "text": "online",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_d4dda5bf",
+      "text": "cartucho",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_60a1bd58",
+      "text": "pixel",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_a4385d2c",
+      "text": "arcade",
+      "categories": [
+        "Videojuegos"
+      ]
+    },
+    {
+      "id": "i_0508bd5a",
+      "text": "guitarra",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_3d89ad73",
+      "text": "piano",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_b130fdf7",
+      "text": "batería",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_20e7abce",
+      "text": "violín",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_d404ec20",
+      "text": "micrófono",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_ccd40b7d",
+      "text": "altavoz",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_5c7c39dd",
+      "text": "concierto",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_53b4636e",
+      "text": "canción",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_191868a8",
+      "text": "álbum",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_f1a84313",
+      "text": "banda",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_5e0ee5bc",
+      "text": "orquesta",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_026307bd",
+      "text": "melodía",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_aa637f0e",
+      "text": "ritmo",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_9272dc83",
+      "text": "nota",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_806e2ab2",
+      "text": "partitura",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_fe425b4d",
+      "text": "ensayo",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_caf89da3",
+      "text": "escenario",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_7286734e",
+      "text": "festival",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_2b6bb282",
+      "text": "DJ",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_a719d53c",
+      "text": "mezcla",
+      "categories": [
+        "Musica"
+      ]
+    },
+    {
+      "id": "i_8b23c5ef",
+      "text": "lluvia",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_c1a1f2c5",
+      "text": "nieve",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_80299493",
+      "text": "viento",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_c2385c19",
+      "text": "tormenta",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_6e176d6b",
+      "text": "trueno",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_686fe3b6",
+      "text": "relámpago",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_43b011b2",
+      "text": "nube",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_cecd13f7",
+      "text": "sol",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_66dadd29",
+      "text": "luna",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_7c76a357",
+      "text": "estrella",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_1f56d518",
+      "text": "arcoíris",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_70a4fb07",
+      "text": "río",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_4efd3ab1",
+      "text": "lago",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_725d37e2",
+      "text": "volcán",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_9ee83ee3",
+      "text": "montaña",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_ba39cf81",
+      "text": "cascada",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_5f5fc4cf",
+      "text": "glaciar",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_7446b7f0",
+      "text": "valle",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_6522317f",
+      "text": "isla",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_f2ea8ef5",
+      "text": "océano",
+      "categories": [
+        "Clima y naturaleza"
+      ]
+    },
+    {
+      "id": "i_a4e8ba11",
+      "text": "juguete",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_3f7d1cb9",
+      "text": "peluche",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_80c32ae5",
+      "text": "muñeca",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_ab4ee692",
+      "text": "lego",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_821ecf35",
+      "text": "puzzle",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_167c9eeb",
+      "text": "columpio",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_a883052d",
+      "text": "tobogán",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_99d05f44",
+      "text": "parque",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_4efaf72d",
+      "text": "globo",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_9fb1874d",
+      "text": "canica",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_2ce10e27",
+      "text": "cometa",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_33e33e8e",
+      "text": "patinete",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_01ba71c9",
+      "text": "carrito",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_e1c730ac",
+      "text": "plastilina",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_d410fd70",
+      "text": "cuento",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_66c2e732",
+      "text": "dibujo",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_84dff87d",
+      "text": "pizarra",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_264fb958",
+      "text": "mochila",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_70fe6679",
+      "text": "recreo",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_4ab62f78",
+      "text": "merienda",
+      "categories": [
+        "Cosas de niños"
+      ]
+    },
+    {
+      "id": "i_0a0f8061",
+      "text": "suerte",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_3ddd06fb",
+      "text": "miedo",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_09346210",
+      "text": "amor",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_cdd95451",
+      "text": "amistad",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_15ad8295",
+      "text": "mentira",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_6afd609d",
+      "text": "verdad",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_6cdc2cd0",
+      "text": "sorpresa",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_0664d26f",
+      "text": "recuerdo",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_153ab652",
+      "text": "sueño",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_5ee8ae52",
+      "text": "idea",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_e85ea3dc",
+      "text": "secreto",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_829b7621",
+      "text": "promesa",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_fb7e4256",
+      "text": "error",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_2b1e7167",
+      "text": "victoria",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_114328bd",
+      "text": "derrota",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_5080a460",
+      "text": "esperanza",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_c8875f4c",
+      "text": "confianza",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_b7bbf728",
+      "text": "orgullo",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_618299b6",
+      "text": "curiosidad",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    },
+    {
+      "id": "i_b7c2d4ea",
+      "text": "destino",
+      "categories": [
+        "Cosas abstractas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "tier": "democracia",
+  "meta": {
+    "title": "Democracia",
+    "categoriesCatalog": ["20%", "30%", "40%", "50%"]
+  },
+  "items": [
+    { "id": "d_001", "text": "@random bebe 2 tragos.", "categories": ["20%"] },
+    { "id": "d_002", "text": "Todos beben 1 trago.", "categories": ["20%"] },
+    { "id": "d_003", "text": "@random hace 10 sentadillas.", "categories": ["20%"] },
+    { "id": "d_004", "text": "El último en levantar la mano bebe 2 tragos.", "categories": ["20%"] },
+    { "id": "d_005", "text": "@random bebe 3 tragos o canta una canción corta.", "categories": ["20%"] },
+
+    { "id": "d_006", "text": "@random bebe 3 tragos.", "categories": ["30%"] },
+    { "id": "d_007", "text": "Todos beben 2 tragos si alguna vez han hecho ghosting.", "categories": ["30%"] },
+    { "id": "d_008", "text": "El jugador más fiestero bebe 3 tragos.", "categories": ["30%"] },
+    { "id": "d_009", "text": "@random debe decir su mayor red flag o bebe 4 tragos.", "categories": ["30%"] },
+    { "id": "d_010", "text": "Todos señalan al más ligón; esa persona bebe 3 tragos.", "categories": ["30%"] },
+    { "id": "d_011", "text": "@random bebe 1 trago por cada jugador.", "categories": ["30%"] },
+    { "id": "d_012", "text": "Todos brindan y beben 2 tragos.", "categories": ["30%"] },
+
+    { "id": "d_013", "text": "@random bebe 5 tragos.", "categories": ["40%"] },
+    { "id": "d_014", "text": "Todos enseñan su última foto o beben 3 tragos.", "categories": ["40%"] },
+    { "id": "d_015", "text": "El jugador más celoso bebe 4 tragos.", "categories": ["40%"] },
+    { "id": "d_016", "text": "@random hace 20 sentadillas o bebe 5 tragos.", "categories": ["40%"] },
+    { "id": "d_017", "text": "Todos dicen con quién tendrían una cita del grupo o beben 3 tragos.", "categories": ["40%"] },
+    { "id": "d_018", "text": "El grupo vota al más intenso; esa persona bebe 5 tragos.", "categories": ["40%"] },
+    { "id": "d_019", "text": "@random bebe 3 tragos y elige quién bebe 3 más.", "categories": ["40%"] },
+    { "id": "d_020", "text": "Todos beben 2 tragos por cada ex que tengan.", "categories": ["40%"] },
+
+    { "id": "d_021", "text": "@random bebe 6 tragos.", "categories": ["50%"] },
+    { "id": "d_022", "text": "Todos confiesan a quién besarían o beben 4 tragos.", "categories": ["50%"] },
+    { "id": "d_023", "text": "El grupo vota quién tiene más red flags; esa persona bebe 6 tragos.", "categories": ["50%"] },
+    { "id": "d_024", "text": "@random revela su último mensaje o bebe 7 tragos.", "categories": ["50%"] },
+    { "id": "d_025", "text": "Todos los que hayan sido infieles beben 5 tragos.", "categories": ["50%"] },
+    { "id": "d_026", "text": "@random se quita una prenda o bebe 7 tragos.", "categories": ["50%"] },
+    { "id": "d_027", "text": "El grupo decide quién es más peligroso esta noche; esa persona bebe 6 tragos.", "categories": ["50%"] },
+    { "id": "d_028", "text": "@random bebe 5 tragos sin pausa.", "categories": ["50%"] }
+  ]
+}

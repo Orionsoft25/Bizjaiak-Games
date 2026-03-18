@@ -1,0 +1,1416 @@
+{
+  "version": 1,
+  "tier": "cartas_simples",
+  "type": "cards",
+  "meta": {
+    "title": "Cartas Simples",
+    "categoriesCatalog": [
+      "BeberDirecto",
+      "BeberPicante",
+      "BeberNormas",
+      "BeberComodines"
+    ]
+  },
+  "items": [
+    {
+      "id": "a_06a1d85b",
+      "text": "Bebe 2 tragos.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_90af9881",
+      "text": "El de tu izquierda bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_f5458350",
+      "text": "El de tu derecha bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_ac768270",
+      "text": "Beben todos menos tú.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_a3df15d0",
+      "text": "Bebe si has bebido hoy el dia con un pedo mañanero.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_b2f32deb",
+      "text": "El último en tocar el suelo bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d80c116f",
+      "text": "Bebe una vez por cada sílaba de tu nombre.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_0bbef947",
+      "text": "Elige a alguien para que beba 2.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_3b3da167",
+      "text": "Bebe si estás más borracho que la persona de tu derecha.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d78f3dc8",
+      "text": "Beben los que hayan nacido de Enero a Junio.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_3f6fad42",
+      "text": "Beben los que hayan nacido de Julio a Diciembre.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_2828c75f",
+      "text": "Bebe si has llegado tarde hoy.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_e93b80fb",
+      "text": "Todos beben 1.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d2621915",
+      "text": "Bebe, Bebe y vuelve a beber.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_10132c0a",
+      "text": "El jugador que no sepa nada bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5ebb4572",
+      "text": "Bebe si llevas menos de una hora aquí.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_6c40c9f9",
+      "text": "Elige dos personas: beben y mandan beber.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_58d224ae",
+      "text": "Bebe quien no esté atento o atenta.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_4c00e9fa",
+      "text": "El que esté más cerca de ti bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_88cc5eb1",
+      "text": "Bebe y sonríe. No hay escapatoria.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_7ab035f0",
+      "text": "El último en decir “yo no” bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_9977620a",
+      "text": "Bebe si alguna vez has bebido semen.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_f4a203bc",
+      "text": "Todos los que estén sentados con las piernas cruzadas beben.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_98ce9f58",
+      "text": "El más callado bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_75d24c11",
+      "text": "El más hablador bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_f44d8dd2",
+      "text": "Bebe si sabes que deberías parar.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5e8a9f5d",
+      "text": "El que tenga el vaso más lleno bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_ec12d679",
+      "text": "Bebe una vez por cada tanga en el grupo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_a1105fa4",
+      "text": "Beben los que ya estén bebiendo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d8b7a9f2",
+      "text": "Elige quién bebe contigo hasta que vuelva tu turno.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_c535388d",
+      "text": "Bebe si has repetido ropa.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_b0a1fc5e",
+      "text": "El último en asentir bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5870bd4c",
+      "text": "Bebe sin hacer ruido.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_42453356",
+      "text": "Bebe si te estás riendo ahora mismo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_26ae9515",
+      "text": "El que esté más cómodo bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_07a87949",
+      "text": "Todos beben menos el que sacó la carta.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_50ffee21",
+      "text": "Bebe si ya no recuerdas la última carta.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_e3aff041",
+      "text": "El más serio bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_9485141a",
+      "text": "Bebe 3 tragos.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_7e756ae8",
+      "text": "El jugador con más ropa oscura bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_20cf2228",
+      "text": "El jugador con más ropa clarita bebe”.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_efbe9392",
+      "text": "El último en señalar a alguien bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_e382db38",
+      "text": "Bebe si te has librado mucho hoy.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_57b11426",
+      "text": "Todos beben y nadie se queja.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_1b921ae1",
+      "text": "Bebe mirando a alguien a los ojos.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5a3f6975",
+      "text": "El de enfrente bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_40b1c615",
+      "text": "Bebe si has desayunado hoy.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_7e484a30",
+      "text": "Elige quién bebe ahora de tu vaso.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_cc393918",
+      "text": "Bebe si estás disfrutando demasiado.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_cac24d98",
+      "text": "Todos los que ya hayan bebido hoy, beben otra vez.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_bfc920b2",
+      "text": "El más impaciente bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_fb783616",
+      "text": "Bebe si sabes que esta noche va para largo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5c2486d4",
+      "text": "Bebe si odias a las palomas.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_259507e2",
+      "text": "Bebe si no sabes 2 apellidos de tu madre.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d1e79069",
+      "text": "El que tenga más anillos o pulseras bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_db4313ff",
+      "text": "Bebe 1 y reparte 1.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_3a9e89c4",
+      "text": "El que haya ido hoy al gym bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_45e14a37",
+      "text": "Bebe si no sabes el cumpleaños de alguien del grupo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_2f29929d",
+      "text": "Elige a alguien para beber el doble hasta que vuelva a ser tu turno.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_97a2b3e2",
+      "text": "Todos beben menos el más borracho.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_db7cd4e8",
+      "text": "Bebe si estás sentado cómodo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_afdc500a",
+      "text": "El último en decir un nombre bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_bd92dec2",
+      "text": "Bebe si te pica el culo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_83d8e8c6",
+      "text": "El que esté más cerca del centro bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_e0812fc2",
+      "text": "Bebe y besa al de al lado.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_efcac1c7",
+      "text": "Las 2 personas más guapas beben.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_534b11ec",
+      "text": "Beben quienes se consideren una persona sexy",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_f60aaa06",
+      "text": "Elige quién bebe cuando aplaudas (3 aplausos max).",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5f37377a",
+      "text": "Bebe 2 si sonríes.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_3d190060",
+      "text": "El que haya bebido más rápido hoy bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_88fd6ea3",
+      "text": "Bebe si no sabes qué día es mañana.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d1f14d16",
+      "text": "Todos beben y no preguntan.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_1ccb4c97",
+      "text": "El último en reaccionar bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_bdd8e951",
+      "text": "Bebe si no te apetece beber.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_4490c80c",
+      "text": "Elige a dos: beben 1 cada uno del vaso del otro.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_6021bad5",
+      "text": "Bebe si ya estás sudando.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d6687648",
+      "text": "El que esté más cerca de la salida bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_a0c95eef",
+      "text": "Bebe si no sigues a Bizjaiak en Instagram.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_dde9f0d9",
+      "text": "Todos beben mirando al suelo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_3056317f",
+      "text": "Todos beben, silban y beben.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_1243752f",
+      "text": "Bebe si no te acuerdas de tu profe de mates.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_b6c990db",
+      "text": "Elige quién bebe e insultale.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_9ec1444b",
+      "text": "Bebe si hoy has pensado “me cago”.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_c24bc1ac",
+      "text": "Todos beben 5.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_c030600f",
+      "text": "El último en beber bebe otra vez si bailas.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_18c95164",
+      "text": "Bebe si has cambiado de peinado hoy.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_462e1088",
+      "text": "Elige quién bebe contigo ahora y chin chin.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_d5e630a0",
+      "text": "Bebe sujetando el vaso con 2 dedos.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_a45ccd79",
+      "text": "El que esté más cerca de ti bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_5ad15213",
+      "text": "Bebe si quieres azotes.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_e8682ed6",
+      "text": "Todos beben menos el más viejo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_6ca0098c",
+      "text": "Bebe si sabes que hoy se lia.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_ef0a947c",
+      "text": "El último en eructar bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_2519ec85",
+      "text": "Bebe mirando al cielo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_695b0db1",
+      "text": "Elige a alguien: bebe 3.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_e4f41809",
+      "text": "Bebe si te liarías con alguien del grupo.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_1937fd8f",
+      "text": "Todos beben y punto, pero tu bebes 3.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_be3f7184",
+      "text": "El que esté más elegante bebe.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_321a6ebc",
+      "text": "Bebe si te gustan las manzanas.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "a_71545682",
+      "text": "Chin chin, por vosotros, por Bizjaiak.",
+      "categories": [
+        "BeberDirecto"
+      ]
+    },
+    {
+      "id": "p_0237f56b",
+      "text": "Bebe si has liado con alguien del grupo.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_59a5c06a",
+      "text": "Elige a alguien: beben si se besarían contigo.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_cf042308",
+      "text": "Bebe si has tenido un lío de una noche.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_3939ebf4",
+      "text": "El que más miradas reciba bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_2296ba78",
+      "text": "Señala a quien te liarías hoy. Esa persona bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_2f354936",
+      "text": "Bebe si has enviado nudes.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_1e43a1a1",
+      "text": "Elige dos personas que se besarían: ambas beben.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_d5aa0055",
+      "text": "Bebe si te han dejado en visto hoy.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_e73776c0",
+      "text": "El que más dudas provoque bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_1a78e060",
+      "text": "Bebe si has mentido sobre a quién te gusta.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_ce2c8164",
+      "text": "Elige a alguien: bebe si te parece atractivo.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_13a28c16",
+      "text": "Bebe si has liado borracho.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_2f6b9349",
+      "text": "Todos señalan a alguien sexy. El más señalado bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_0bb20ab3",
+      "text": "Bebe si has tenido un crush aquí.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_8c8ef52d",
+      "text": "Elegid a alguien: bebe si te acostarías con él/ella.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_47ad7f36",
+      "text": "Bebe si has besado a más de uno hoy.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_495863e1",
+      "text": "Bebe si te han metido un dedo en el culo.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_95f73cb7",
+      "text": "Bebe si has tenido drama amoroso reciente.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_0657cff9",
+      "text": "Elige quién sería peor pareja: esa persona bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_96924a57",
+      "text": "Bebe si te han pillado mirando.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_6c7ed958",
+      "text": "Todos señalan a quien liga más. Bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_0e1b03cf",
+      "text": "Bebe si has tenido ghosting.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_8e8c4110",
+      "text": "Elige a alguien para beber contigo por tensión sexual.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_a8bab4ae",
+      "text": "Bebe si te has arrepentido de un lío.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_c49d7a4f",
+      "text": "El más observado bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_de09ad84",
+      "text": "Bebe si has liado en fiesta.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_7677c145",
+      "text": "Elige a alguien: beben quienes se lo fo.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_f81e29a4",
+      "text": "Bebe si has tenido un casi algo.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_c108e9f1",
+      "text": "Todos miran a alguien incómodo: bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_389eda7b",
+      "text": "Bebe si te gusta alguien aquí.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_2fc2ee95",
+      "text": "Elige a dos que pegarían juntos: beben.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_9a09e9da",
+      "text": "Bebe si has tenido lío secreto.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_6c7e105c",
+      "text": "El más provocador bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_e7b38501",
+      "text": "Bebe si te han roto el corazón.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_8bd8adb3",
+      "text": "Elige a alguien: bebe si te parece peligroso.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_24972077",
+      "text": "Bebe si has coqueteado hoy.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_785d20c0",
+      "text": "Todos señalan al más hot: bebe.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_59ee0711",
+      "text": "Bebe si has liado con alguien conocido.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_c37b363a",
+      "text": "Elige a alguien: beben si hay tensión sexual.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_22463afa",
+      "text": "Bebe si alguien del grupo te ha puesto de los nervios.",
+      "categories": [
+        "BeberPicante"
+      ]
+    },
+    {
+      "id": "p_d808ab8a",
+      "text": "No puedes decir nombres durante 2 rondas.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_2a4cba71",
+      "text": "No puedes señalar durante 2 rondas.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_f1e4996f",
+      "text": "No puedes cruzar piernas. Si lo haces, bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_17160c15",
+      "text": "Cada vez que rías, bebes (2 rondas).",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_24db4396",
+      "text": "Elige una palabra prohibida (2 rondas).",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_190e5732",
+      "text": "No puedes hablar hasta la próxima carta.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_865fb85d",
+      "text": "Si dudas antes de beber, bebes doble.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_4b4cd51c",
+      "text": "Cada vez que bebas, añade 1 trago extra.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_651b07f3",
+      "text": "No puedes mirar a nadie a los ojos (2 rondas).",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_27a4b445",
+      "text": "Cada vez que alguien diga tu nombre, si contestas, bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_e492350a",
+      "text": "Elige a alguien: copia tus castigos.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_d9c827f2",
+      "text": "Si te quejas, bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_970e6a18",
+      "text": "No puedes apoyar la espalda ni las manos (2 rondas).",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_0304c1bb",
+      "text": "Cada carta que te afecte, bebes 1 más.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_a4e10568",
+      "text": "Elige una norma absurda (2 rondas).",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_51b50f58",
+      "text": "No puedes usar los dedos al beber.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_072e1beb",
+      "text": "Cada vez que hables sin turno, bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_affb991d",
+      "text": "Si sonríes al beber, repites.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_a4872a77",
+      "text": "No puedes negar con la cabeza.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_0f83d845",
+      "text": "Cada ronda sin beber, bebes 2.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_98e36320",
+      "text": "Elige a alguien: si bebe, tú también.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_23f4550b",
+      "text": "No puedes decir “vale”.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_9d42c57f",
+      "text": "Cada vez que alguien se equivoque, tú bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_e1038cc5",
+      "text": "No puedes cambiar de postura, congelado (menos para beber).",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_281ef894",
+      "text": "Si miras el centro, bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_cf0a8e87",
+      "text": "Cada vez que alguien diga “bizjaiak”, bebes.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_042de54f",
+      "text": "Tirate un pedo ahora mismo o bebe.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_d291e03d",
+      "text": "Si rompes una norma, bebes doble.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_1e343807",
+      "text": "No puedes hablar en la próxima ronda.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_eb879f9d",
+      "text": "Di 5 animales verdes rápido o bebe.",
+      "categories": [
+        "BeberNormas"
+      ]
+    },
+    {
+      "id": "p_25dc60f3",
+      "text": "Cancela el próximo trago de quien quieras.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_8684d8ef",
+      "text": "Intercambia tu castigo con alguien.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_8cd5026b",
+      "text": "Duplica la próxima carta.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_ee01af57",
+      "text": "Rechaza hasta 3 tragos",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_d1d0a462",
+      "text": "Todos beben el doble durante un turno.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_5134a6e3",
+      "text": "Elige quién recibirá próxima carta.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_2247f129",
+      "text": "Usa tu próxima carta con los de izquierda y derecha.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_20fa677c",
+      "text": "Elige a otra persona, decidirá si bebes o no tus tragos del próximo turno",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_9d42d1fa",
+      "text": "Elige a alguien, librale del próximo castigo",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_717daf9b",
+      "text": "Invierte una norma activa.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_36d00048",
+      "text": "Elige quién bebe cada vez que tú bebas esta ronda.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_3a6dad8a",
+      "text": "Repite la última carta.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_18e0381f",
+      "text": "Elige a alguien para beber por ti tu próximo trago.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_3ab3123c",
+      "text": "Todos los castigos se duplican una ronda.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_fc594f71",
+      "text": "Elimina una norma activa.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_7056911a",
+      "text": "Elige a alguien: copia tu próximo castigo.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_f952d2d8",
+      "text": "Cambia castigos entre dos personas.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_54592813",
+      "text": "Nadie puede hablar hasta que alguien beba.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_00053bc5",
+      "text": "Elige quién manda la próxima ronda y hacedle caso en todo (lo legal).",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_44b912fe",
+      "text": "Todos beben cuando tú bebas (1 ronda).",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_6c5ba20f",
+      "text": "Anula la siguiente carta.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_239a5a17",
+      "text": "Convierte la próxima carta en todos beben.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_60545845",
+      "text": "Elige a alguien para beber siempre contigo (2 rondas).",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_de290870",
+      "text": "Cambia el sentido del corro.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_30175e83",
+      "text": "Duplica tu próximo trago.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_b60db0ce",
+      "text": "Elige a alguien para beber el doble cuando tu bebas.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_1c2db85f",
+      "text": "Cancela una norma cuando quieras.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_b34a7fde",
+      "text": "Todos beben ahora mismo.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_409a7039",
+      "text": "Elige a alguien para decidir castigos.",
+      "categories": [
+        "BeberComodines"
+      ]
+    },
+    {
+      "id": "p_f205aca2",
+      "text": "Caos total: todos bebeis por cada aplauso (5 max).",
+      "categories": [
+        "BeberComodines"
+      ]
+    }
+  ]
+}

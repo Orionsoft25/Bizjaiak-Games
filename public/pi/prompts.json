@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "tier": "pack",
+  "meta": {
+    "title": "",
+    "categoriesCatalog": [
+      "Originales"
+    ]
+  },
+  "items": [
+    {
+      "id": "i_3818e0e6",
+      "text": "¿Qué es lo que más le gusta a los niños?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_eea04dbd",
+      "text": "¿Cuál es el próximo regalo del Happy Meal de McDonald’s?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_b1dcf684",
+      "text": "En su próximo número, National Geographic publicará un reportaje de 10 páginas sobre ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6960611a",
+      "text": "Durante el sexo, me gusta pensar en ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_5ecce723",
+      "text": "¿Qué es lo que me quita el sueño?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_e8a33246",
+      "text": "La nueva dieta de moda consiste en comer solo ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f04ec2f8",
+      "text": "¿Cuál es el placer oculto de Batman?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_0e33c1d8",
+      "text": "¿Qué trajo Colón de las Américas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_029f840f",
+      "text": "Bebé, no llores, solo es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_a410ecd4",
+      "text": "¿Cuál es el secreto de mi éxito?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_419664f5",
+      "text": "El casting para la nueva película de Disney busca a alguien que represente ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_571109b8",
+      "text": "¿Qué es lo que huele tan mal en el ascensor?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_b56c3d25",
+      "text": "La mayor decepción de mis padres fue ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_02deeead",
+      "text": "¿Cuál es la nueva atracción del parque de diversiones?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_09c39bf5",
+      "text": "¿Qué usa el Papa para relajarse los domingos?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ac6d336b",
+      "text": "¿Qué es lo que realmente mató a los dinosaurios?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_efee3528",
+      "text": "Mi vida se resume en una palabra: ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_aa96ffce",
+      "text": "¿Qué es lo que hace que el matrimonio sea soportable?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_39b1be35",
+      "text": "En un mundo perfecto, todos tendríamos ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ef69a592",
+      "text": "¿Qué es lo que más asusta a los ancianos?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_10130645",
+      "text": "La última voluntad de mi abuelo fue que tiraran ________ a su tumba.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_4ecf9d11",
+      "text": "¿Cuál es el superpoder más inútil del mundo?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_28856d5e",
+      "text": "Mi primer beso fue arruinado por ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_810b7c69",
+      "text": "¿Qué es lo que siempre sobra en una fiesta de Navidad?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6645b578",
+      "text": "¿Cuál es el nombre del nuevo perfume de Chanel?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_9719cc0c",
+      "text": "El FBI me vigila por mi obsesión con ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_93be202f",
+      "text": "¿Qué es lo que hace que los hombres lloren?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_4811b863",
+      "text": "La verdadera razón de la Tercera Guerra Mundial será ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c35a501d",
+      "text": "¿Qué se siente al ser un millonario excéntrico?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_392eea1f",
+      "text": "El próximo reality show de Netflix tratará sobre ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_e127a3d8",
+      "text": "¿Cuál es el nuevo deporte olímpico?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_58be3008",
+      "text": "Para mi próximo truco de magia, necesitaré ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_7e58ac49",
+      "text": "¿Qué es lo que mi madre esconde en el cajón de la mesita de noche?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_5b077102",
+      "text": "Lo que más me gusta de la universidad es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_e6672e14",
+      "text": "¿Cómo voy a morir?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ac70e7ba",
+      "text": "¿Qué es lo que los políticos usan para ganar votos?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f227d8ef",
+      "text": "En el futuro, la moneda oficial será ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_35321271",
+      "text": "¿Qué es lo que realmente hay dentro de una salchicha de Frankfurt?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f4101650",
+      "text": "Mi terapia consiste básicamente en ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f000d938",
+      "text": "¿Cuál es el peor regalo que puedes recibir en un Baby Shower?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_45902be3",
+      "text": "¿Qué es lo que hace que el Wi-Fi vaya lento?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_8e6d3373",
+      "text": "La nueva película de Pixar trata sobre la vida interior de ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_eecd9ccf",
+      "text": "¿Qué es lo que causa las pesadillas de los dentistas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_1da88546",
+      "text": "No sabía que me gustaba ________ hasta que probé el alcohol.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ba6ca3a3",
+      "text": "¿Cuál es la mejor forma de empezar una conversación en una primera cita?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2e6e50ae",
+      "text": "¿Qué es lo que esconden los Illuminati?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6365b5a1",
+      "text": "Si pudiera viajar en el tiempo, le daría ________ a Hitler.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_61f03857",
+      "text": "¿Qué es lo que hace que el café de la oficina sepa tan mal?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c616921c",
+      "text": "El apocalipsis comenzará cuando ________ se vuelva viral.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_050aaa80",
+      "text": "¿Qué es lo que más echo de menos de mi infancia?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c24e636e",
+      "text": "¿Qué es lo que los astronautas hacen en secreto en el espacio?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_cb74f7dc",
+      "text": "Mi mayor fetiche es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_869c358f",
+      "text": "¿Qué es lo que mantiene unido mi matrimonio?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_85a4af55",
+      "text": "La nueva aplicación de moda sirve para encontrar ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_a21d60df",
+      "text": "¿Qué es lo que hace que mi perro se vuelva loco?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_27dd540c",
+      "text": "El ingrediente secreto de la Coca-Cola es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_bcf38cd6",
+      "text": "¿Qué es lo que realmente pasó con los mayas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_8b372b02",
+      "text": "Mi superpoder sería invocar ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_3c9ec5cd",
+      "text": "¿Qué es lo que hace que la gente se vuelva loca en las rebajas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ed89931b",
+      "text": "¿Cuál es el peor nombre para un barco?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_07ec070d",
+      "text": "El Papa ha declarado que ________ es ahora un pecado mortal.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_0cb933f0",
+      "text": "¿Qué es lo que hace que los bebés lloren en los aviones?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_85c14dbf",
+      "text": "La cura para el cáncer resultó ser ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_37b88826",
+      "text": "¿Qué es lo que hay al final del arcoíris?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_60adac54",
+      "text": "¿Cuál es el secreto de la eterna juventud?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_82c60e66",
+      "text": "¿Qué es lo que hace que las pelis de terror den miedo?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ca5eba72",
+      "text": "Mi plan para dominar el mundo incluye ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_8e4c5c92",
+      "text": "¿Qué es lo que realmente ocurrió en el Área 51?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_a649f7f9",
+      "text": "¿Cuál es la peor excusa para llegar tarde al trabajo?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_be220491",
+      "text": "¿Qué es lo que hace que el chocolate sea tan adictivo?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_82ebf699",
+      "text": "La nueva serie de HBO es una versión erótica de ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2c4b3dc4",
+      "text": "¿Qué es lo que los gatos planean mientras dormimos?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2a9082fa",
+      "text": "Mi mayor arrepentimiento es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_64374686",
+      "text": "¿Qué es lo que hace que los adolescentes sean tan rebeldes?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c9a9f2d4",
+      "text": "¿Cuál es el mejor uso para el dinero de los impuestos?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_0993f435",
+      "text": "¿Qué es lo que los científicos acaban de descubrir en Marte?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_7a980be2",
+      "text": "Mi estrategia de seducción consiste en ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_158dc5d6",
+      "text": "¿Qué es lo que hace que las bodas sean tan caras?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6e74aeb0",
+      "text": "El nuevo sabor de helado de Ben & Jerry’s es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ce530317",
+      "text": "¿Qué es lo que me hace sentir como un adulto?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_9c28381e",
+      "text": "¿Cuál es el peor objeto para usar como papel higiénico?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_18d145b4",
+      "text": "¿Qué es lo que los fantasmas hacen en las casas encantadas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_1c29ef63",
+      "text": "Mi biografía se titulará \"________: Una historia de fracaso\".",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_bb4cbea9",
+      "text": "¿Qué es lo que hace que el reggaetón sea tan popular?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_1f496063",
+      "text": "¿Cuál es el secreto de la felicidad?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_4c5c7226",
+      "text": "¿Qué es lo que los payasos esconden bajo el maquillaje?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_885de46d",
+      "text": "Mi mayor miedo es despertarme y encontrar ________ en mi cama.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_db8e9961",
+      "text": "¿Qué es lo que hace que las vacaciones sean estresantes?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_d06403a2",
+      "text": "El próximo gran invento de Elon Musk es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_00eee556",
+      "text": "¿Qué es lo que los peces piensan de nosotros?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_acea536f",
+      "text": "Mi técnica para sobrevivir a un ataque zombi es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f7d1888d",
+      "text": "¿Qué es lo que hace que los profesores pierdan la paciencia?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2fb0a61c",
+      "text": "¿Cuál es la peor canción para bailar en una boda?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_7f07aef1",
+      "text": "¿Qué es lo que realmente hay en el fondo del mar?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_7147b72a",
+      "text": "Mi sueño erótico recurrente involucra a ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c7060fa9",
+      "text": "¿Qué es lo que hace que las redes sociales sean tan tóxicas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c2089f26",
+      "text": "El próximo escándalo político será por ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_cd732319",
+      "text": "¿Qué es lo que los veganos comen en secreto?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_b68d0b3a",
+      "text": "Mi religión se basa en la adoración a ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_cde57f0c",
+      "text": "¿Qué es lo que hace que los lunes sean tan horribles?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_29da6216",
+      "text": "¿Cuál es el peor lugar para proponer matrimonio?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6ebaf2f8",
+      "text": "¿Qué es lo que los multimillonarios hacen por diversión?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_b48d4fcd",
+      "text": "Mi mayor talento oculto es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f3559ea9",
+      "text": "¿Qué es lo que hace que el sushi sea tan caro?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_bde57585",
+      "text": "El próximo paso en la evolución humana es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_43517dca",
+      "text": "¿Qué es lo que los perros sueñan?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6c5c23fc",
+      "text": "Mi solución para el tráfico es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ef4fe9e6",
+      "text": "¿Qué es lo que hace que la pizza de piña sea tan polémica?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_3964b68e",
+      "text": "¿Cuál es el peor objeto para llevar a un funeral?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_5e710fbc",
+      "text": "¿Qué es lo que los espías esconden en sus zapatos?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_53172ba4",
+      "text": "Mi mayor adicción es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_5a28612b",
+      "text": "¿Qué es lo que hace que las películas de Adam Sandler sean tan malas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_9e361206",
+      "text": "¿Cuál es el secreto para una vida larga?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_298bfcd7",
+      "text": "¿Qué es lo que los piratas realmente buscaban?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6c770b16",
+      "text": "Mi mayor debilidad es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f1f15569",
+      "text": "¿Qué es lo que hace que el gimnasio sea tan aburrido?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c4df13ab",
+      "text": "El próximo desastre natural será causado por ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_ebff1961",
+      "text": "¿Qué es lo que los niños esconden debajo de la cama?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_57effd5e",
+      "text": "Mi forma favorita de perder el tiempo es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_33d010ca",
+      "text": "¿Qué es lo que hace que los gatos sean tan raros?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_947b8fb9",
+      "text": "¿Cuál es el peor sabor de pasta de dientes?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_110d21cd",
+      "text": "¿Qué es lo que los superhéroes hacen en su tiempo libre?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_126820e3",
+      "text": "Mi mayor logro en la vida es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_fb0f2fdc",
+      "text": "¿Qué es lo que hace que la cerveza sea tan buena?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_cb048ce3",
+      "text": "El próximo gran avance médico será ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_54d788f1",
+      "text": "¿Qué es lo que los árboles piensan de nosotros?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_d58ff8c8",
+      "text": "Mi forma de relajarme después de un largo día es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_db0dadfe",
+      "text": "¿Qué es lo que hace que las series de adolescentes sean tan irreales?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_61486c53",
+      "text": "¿Cuál es el peor objeto para usar como arma?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_153317bc",
+      "text": "¿Qué es lo que los pajaritos cantan realmente?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_e95774d7",
+      "text": "Mi mayor fantasía es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_677216ff",
+      "text": "¿Qué es lo que hace que la tecnología sea tan frustrante?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_90bfe264",
+      "text": "El próximo gran éxito de taquilla será sobre ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6c1a88dd",
+      "text": "¿Qué es lo que los bebés piensan de sus padres?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_7ecd2fe8",
+      "text": "Mi forma de evitar responsabilidades es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_1ec9aeeb",
+      "text": "¿Qué es lo que hace que las pelis de Disney sean tan trágicas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_490a4e27",
+      "text": "¿Cuál es el peor lugar para una primera cita?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2493ab5a",
+      "text": "¿Qué es lo que los insectos hacen en nuestras casas?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_d3c24106",
+      "text": "Mi mayor secreto es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_f4306af2",
+      "text": "¿Qué es lo que hace que el café sea tan necesario?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_11c798a3",
+      "text": "El próximo gran cambio climático será causado por ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2b7122ba",
+      "text": "¿Qué es lo que los abuelos piensan de Internet?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_2b29560b",
+      "text": "Mi forma de lidiar con el estrés es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_c3054611",
+      "text": "¿Qué es lo que hace que tu mejor amiga sea puta?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_bff5e34b",
+      "text": "¿Cuál es el peor objeto para regalar en San Valentín?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_7e86f340",
+      "text": "¿Qué es lo que los animales del zoo piensan de los visitantes?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_445d8096",
+      "text": "Mi mayor obsesión actual es ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_6803e913",
+      "text": "¿Qué es lo que hace que la música moderna sea tan extraña?",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_5e8060d3",
+      "text": "El próximo gran descubrimiento arqueológico será ________.",
+      "categories": [
+        "Originales"
+      ]
+    },
+    {
+      "id": "i_1372ed80",
+      "text": "¿Qué es lo que realmente mueve el mundo?",
+      "categories": [
+        "Originales"
+      ]
+    }
+  ]
+}
